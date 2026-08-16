@@ -1,3 +1,5 @@
+
+
 # Email-to-RSS
 
 Convert email newsletters into a private RSS feed using Cloudflare Workers + ForwardEmail.
@@ -27,7 +29,7 @@ Email-to-RSS keeps the same workflow while avoiding shared domains and shared da
 ## Architecture
 
 1. ForwardEmail forwards inbound messages to `https://yourdomain.com/api/inbound`.
-2. The Worker validates the request source against ForwardEmail MX IP ranges.
+2. The Worker validates the request source against ForwardEmail MX IP addresses.
 3. The Worker parses and stores incoming content in KV.
 4. `https://yourdomain.com/rss/:feedId` renders RSS from stored items.
 5. `/admin` provides feed management and email deletion.
