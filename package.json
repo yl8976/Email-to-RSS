@@ -24,7 +24,7 @@
     "prettier": "^3.8.1",
     "typescript": "^5.9.3",
     "vitest": "^4.0.18",
-    "wrangler": "^4.63.0"
+    "wrangler": "^4.177.0"
   },
   "dependencies": {
     "feed": "^5.2.0",
