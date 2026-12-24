@@ -18,12 +18,12 @@
     "@cloudflare/workers-types": "^4.20260206.0",
     "@types/mailparser": "^3.4.6",
     "@types/rss": "^0.0.32",
-    "@vitest/coverage-v8": "^4.0.18",
+    "@vitest/coverage-v8": "^4.1.12",
     "happy-dom": "^20.5.0",
     "msw": "^2.12.8",
     "prettier": "^3.8.1",
     "typescript": "^5.9.3",
-    "vitest": "^4.0.18",
+    "vitest": "^4.1.12",
     "wrangler": "^4.63.0"
   },
   "dependencies": {
