@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+yarn.lock
+
+# Build
+dist/
+.wrangler/
+.dev.vars
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System
+.DS_Store
+Thumbs.db 
+
+# Cloudflare
+wrangler.toml
+
+# Local credentials and generated configuration
+.env.*
+.dev.vars.*
+wrangler.json
+wrangler.jsonc
+*.sqlite
+*.sqlite3
+*.pem
+.cursor/

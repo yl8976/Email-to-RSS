@@ -1,0 +1,58 @@
+name = "email-to-rss"
+main = "src/index.ts"
+compatibility_date = "REPLACE_WITH_COMPATIBILITY_DATE"
+compatibility_flags = ["nodejs_compat"]
+
+# Global KV Namespace bindings
+kv_namespaces = [
+  { binding = "EMAIL_STORAGE", id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID", preview_id = "REPLACE_WITH_YOUR_PREVIEW_KV_NAMESPACE_ID" }
+]
+
+[[d1_databases]]
+binding = "ADMIN_DB"
+database_name = "email-to-rss-admin"
+database_id = "REPLACE_WITH_ADMIN_D1_ID"
+
+[observability]
+redact_query_string = true
+
+[observability.logs]
+enabled = true
+invocation_logs = false
+
+# Global Environment variables
+[vars]
+DOMAIN = "REPLACE_WITH_YOUR_DOMAIN" # Your custom domain for emails
+
+# Development environment
+[env.dev]
+workers_dev = true
+
+# Production environment
+[env.production]
+workers_dev = false
+
+kv_namespaces = [
+  { binding = "EMAIL_STORAGE", id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID" }
+]
+
+routes = [
+  { pattern = "REPLACE_WITH_YOUR_DOMAIN", custom_domain = true },
+  { pattern = "www.REPLACE_WITH_YOUR_DOMAIN", custom_domain = true }
+]
+
+[[env.production.d1_databases]]
+binding = "ADMIN_DB"
+database_name = "email-to-rss-admin"
+database_id = "REPLACE_WITH_ADMIN_D1_ID"
+
+# Request URLs can contain private subscription credentials.
+[env.production.observability]
+redact_query_string = true
+
+[env.production.observability.logs]
+enabled = true
+invocation_logs = false
+
+[env.production.vars]
+DOMAIN = "REPLACE_WITH_YOUR_DOMAIN"

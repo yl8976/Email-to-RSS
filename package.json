@@ -1,0 +1,36 @@
+{
+  "name": "email-to-rss",
+  "version": "0.1.0",
+  "description": "A service that converts email newsletters to RSS feeds using Cloudflare Workers",
+  "main": "dist/worker.js",
+  "scripts": {
+    "build": "wrangler deploy --dry-run --outdir=dist",
+    "format": "prettier --write '**/*.{js,ts,css,json,md}'",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --env production",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260206.0",
+    "@types/mailparser": "^3.4.6",
+    "@types/rss": "^0.0.32",
+    "@types/sanitize-html": "^2.16.2",
+    "@vitest/coverage-v8": "^4.0.18",
+    "msw": "^2.12.8",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18",
+    "wrangler": "^4.63.0"
+  },
+  "dependencies": {
+    "@simplewebauthn/server": "^14.2.1",
+    "feed": "^5.2.0",
+    "hono": "^4.13.28",
+    "sanitize-html": "^2.19.0",
+    "zod": "^4.6.7"
+  }
+}
